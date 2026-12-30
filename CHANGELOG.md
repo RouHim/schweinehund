@@ -1,3 +1,9 @@
+## [1.11.2](https://github.com/RouHim/schweinehund/compare/v1.11.1...v1.11.2) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** update rust crate mimalloc to v3 ([7e5f14d](https://github.com/RouHim/schweinehund/commit/7e5f14d2c9c7b4998e30f2399babdb6692846e89))
+
 ## [1.11.1](https://github.com/RouHim/schweinehund/compare/v1.11.0...v1.11.1) (2026-05-01)
 
 
